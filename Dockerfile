@@ -32,6 +32,8 @@ RUN apt-get -y update && apt-get -y install \
   uuid-dev              \
   zip \
   sudo \
+  python3-packaging \
+  python3-pexpect \
   clang
 
 ARG USER
